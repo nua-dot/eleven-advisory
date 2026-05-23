@@ -1,0 +1,248 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">11 Advisory<span style="color: #25D366;">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#lokasi">Jaringan</a></li>
+                <li><a href="#booking">Jadwal Konsultasi</a></li>
+                <li><a href="#pricing">Investasi</a></li>
+                <li><a href="#contact" class="btn-nav">Hubungi Kami</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Fokus Kembangkan Bisnis, <br>Urusan Legal Biar Kami yang Bereskan.</h1>
+            <p>Jangan biarkan celah hukum menghancurkan mimpimu. 11 Advisory hadir memberikan perlindungan hukum kelas korporasi dengan harga <strong>ramah UMKM & Freelancer</strong>. 100% transparan, tanpa biaya siluman.</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary">Jadwalkan Konsultasi</a>
+                <a href="#services" class="btn btn-secondary">Pelajari Layanan Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Solusi Legal Anti-Pusing</h2>
+                <p>Kami tahu setiap bisnis punya risikonya masing-masing. Pilih perlindungan yang paling pas untuk perisai bisnismu.</p>
+            </div>
+            <div class="grid-cards-6">
+                <div class="card service-card">
+                    <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=500&q=80" alt="Ekspor Impor" class="service-img">
+                    <div class="card-content">
+                        <h3>Ekspor & Impor</h3>
+                        <p>Tembus pasar global tanpa takut barang tertahan. Kami urus kontrak dagang internasional hingga regulasi bea cukai dengan presisi.</p>
+                    </div>
+                </div>
+                <div class="card service-card">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=500&q=80" alt="F&B" class="service-img">
+                    <div class="card-content">
+                        <h3>Food & Beverage (F&B)</h3>
+                        <p>Amankan resep rahasiamu dan pastikan izin edar (BPOM/PIRT) tuntas sebelum restoran atau produkmu viral.</p>
+                    </div>
+                </div>
+                <div class="card service-card">
+                    <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=500&q=80" alt="Fashion" class="service-img">
+                    <div class="card-content">
+                        <h3>Fashion & Kreatif</h3>
+                        <p>Karyamu berharga. Kami bantu daftarkan Merek (HAKI) dan amankan royalti desainmu dari para penjiplak.</p>
+                    </div>
+                </div>
+                <div class="card service-card highlight-card">
+                    <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=500&q=80" alt="UMKM Halal" class="service-img">
+                    <div class="card-content">
+                        <h3>Sertifikasi Halal</h3>
+                        <p>Tingkatkan omzet dengan logo Halal. Kami dampingi proses audit BPJPH & MUI dari nol sampai sertifikat di tangan.</p>
+                    </div>
+                </div>
+                <div class="card service-card highlight-card">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=500&q=80" alt="Freelance" class="service-img">
+                    <div class="card-content">
+                        <h3>Pelindung Freelancer</h3>
+                        <p>Ucapkan selamat tinggal pada klien yang kabur bayar. Kami buatkan kontrak kerja tahan peluru untuk project lokal maupun luar negeri.</p>
+                    </div>
+                </div>
+                <div class="card service-card">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=500&q=80" alt="Komoditas" class="service-img">
+                    <div class="card-content">
+                        <h3>Legalitas Komoditas</h3>
+                        <p>Bermain di sektor tambang rakyat atau agrikultur? Pastikan legalitas lahan dan izin distribusimu aman dari sengketa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lokasi" class="lokasi section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Jangkauan 38 Provinsi</h2>
+                <p>Cek ketersediaan konsultan ahli di wilayahmu sebelum menjadwalkan pertemuan.</p>
+            </div>
+            <div class="search-container">
+                <select id="province-select" class="location-select"><option value="">Pilih Provinsi</option></select>
+                <select id="city-select" class="location-select" disabled><option value="">Pilih Kota</option></select>
+                <button id="btn-search-location" class="btn btn-primary">Cari Konsultan</button>
+            </div>
+            <div id="consultant-result" class="consultant-result" style="display: none; margin-top: 40px;"></div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Jadwalkan Konsultasi</h2>
+                <p>Pilih waktu dan lokasi yang pas. Tim pakar kami siap mendengarkan dan memberi solusi legal terbaik untukmu.</p>
+            </div>
+            <div class="booking-card">
+                <form id="booking-form" class="form-grid">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="whatsapp">Nomor WhatsApp</label>
+                        <input type="tel" id="whatsapp" placeholder="Contoh: 08123456789" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="book-prov">Provinsi Domisili</label>
+                        <select id="book-prov" required><option value="">Pilih Provinsi</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="book-city">Kota / Kabupaten</label>
+                        <select id="book-city" disabled required><option value="">Pilih Kota</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Pilih Tanggal</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="topic">Topik Konsultasi</label>
+                        <select id="topic" required>
+                            <option value="">Pilih Topik Terkait...</option>
+                            <option value="Ekspor & Impor">Ekspor & Impor</option>
+                            <option value="Food & Beverage">Food & Beverage (F&B)</option>
+                            <option value="Fashion & Kreatif">Fashion & Kreatif</option>
+                            <option value="Sertifikasi Halal">Sertifikasi Halal</option>
+                            <option value="Legal Freelance">Legal Freelance</option>
+                            <option value="Komoditas">Legalitas Komoditas</option>
+                            <option value="Pendirian PT/CV">Pendirian Badan Usaha (PT/CV)</option>
+                            <option value="Lainnya">Lainnya / Belum Yakin</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <button type="submit" class="btn btn-primary btn-block">Kirim Jadwal via WhatsApp</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="team section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tim Utama Kami</h2>
+                <p>Kolaborasi para pemimpin visioner dan pakar hukum spesialis yang siap mengamankan bisnismu.</p>
+            </div>
+            
+            <h3 class="subtitle-team">Board of Directors</h3>
+            <div class="grid-cards">
+                <div class="card team-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80" alt="CEO" class="team-avatar-img">
+                    <h3>Ari Hardyanto</h3>
+                    <p class="specialty">CEO</p>
+                    <p class="desc">Visi utama pada akses hukum untuk rakyat.</p>
+                </div>
+                <div class="card team-card">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=80" alt="COO" class="team-avatar-img">
+                    <h3>Andreas Hangga</h3>
+                    <p class="specialty">COO</p>
+                    <p class="desc">Pakar operasional & ekspansi nasional.</p>
+                </div>
+                <div class="card team-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="CMO" class="team-avatar-img">
+                    <h3>Evi Christiani</h3>
+                    <p class="specialty">CMO</p>
+                    <p class="desc">Ahli strategi edukasi & pemasaran UMKM.</p>
+                </div>
+                <div class="card team-card">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80" alt="CTO" class="team-avatar-img">
+                    <h3>Lydia Nuari Dewi</h3>
+                    <p class="specialty">CTO</p>
+                    <p class="desc">Inovator sistem integrasi legal digital.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Investasi Legal Jelas</h2>
+                <p>Tanpa biaya siluman. Transparansi adalah identitas kami.</p>
+            </div>
+            <div class="grid-cards">
+                <div class="card pricing-card">
+                    <h3>Starter Legal</h3>
+                    <div class="price">Rp 499.000</div>
+                    <ul class="features">
+                        <li>Konsultasi Zoom 1 Jam</li>
+                        <li>Review 1 Kontrak Jasa</li>
+                        <li>Cocok untuk Freelancer</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-outline-primary">Pilih & Jadwalkan</a>
+                </div>
+                <div class="card pricing-card popular">
+                    <div class="badge">Terlaris</div>
+                    <h3>UMKM Growth</h3>
+                    <div class="price">Rp 1.999.000</div>
+                    <ul class="features">
+                        <li>Konsultasi Unlimited (1 Bln)</li>
+                        <li>Izin Halal / Merek Dasar</li>
+                        <li>Cocok untuk Bisnis F&B/Fashion</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-primary">Pilih & Jadwalkan</a>
+                </div>
+                <div class="card pricing-card">
+                    <h3>Scale-Up</h3>
+                    <div class="price">Rp 4.500.000</div>
+                    <ul class="features">
+                        <li>Legalitas Ekspor Lengkap</li>
+                        <li>Kontrak Bilingual (INTL)</li>
+                        <li>Dukungan Konsultan Lokal</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-outline-primary">Pilih & Jadwalkan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>11 Advisory.</h2>
+                    <p>Mitra legal terpercaya untuk pertumbuhan bisnis Anda. Profesional, terjangkau, dan hadir di seluruh Indonesia.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Kontak & Lokasi</h4>
+                    <p>📍 Gedung Merdeka, Padanaran, Semarang</p>
+                    <p>📧 info@11advisory.com</p>
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-whatsapp" style="display: inline-block; margin-top: 10px;">Chat WhatsApp Admin</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 11 Advisory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
